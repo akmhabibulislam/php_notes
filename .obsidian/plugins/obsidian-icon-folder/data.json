@@ -1,0 +1,46 @@
+{
+  "settings": {
+    "migrated": 6,
+    "iconPacksPath": ".obsidian/icons",
+    "fontSize": 16,
+    "emojiStyle": "native",
+    "iconColor": null,
+    "recentlyUsedIcons": [
+      "LiAlignCenter",
+      "LiAlarmMinus",
+      "LiActivity",
+      "LiBadgeAlert",
+      "LiBaby"
+    ],
+    "recentlyUsedIconsSize": 5,
+    "rules": [],
+    "extraMargin": {
+      "top": 0,
+      "right": 4,
+      "bottom": 0,
+      "left": 0
+    },
+    "iconInTabsEnabled": false,
+    "iconInTitleEnabled": false,
+    "iconInTitlePosition": "above",
+    "iconInFrontmatterEnabled": false,
+    "iconInFrontmatterFieldName": "icon",
+    "iconColorInFrontmatterFieldName": "iconColor",
+    "iconsBackgroundCheckEnabled": false,
+    "iconsInNotesEnabled": true,
+    "iconsInLinksEnabled": true,
+    "iconIdentifier": ":",
+    "lucideIconPackType": "native",
+    "debugMode": false,
+    "useInternalPlugins": false
+  },
+  "Note 2 PHP Core Foundations.md": "LiAsteriskSquare",
+  "Note 3 HTML Forms and HTTP Requests.md": "LiAlignHorizontalDistributeCenter",
+  "Note 4 Form Validation (PHP and JavaScript).md": "LiAlignEndVertical",
+  "Note 5 MVC Architecture and File Loading.md": "LiAxis3d",
+  "Note 6 File Uploads and Upload Security.md": "LiBaby",
+  "Note 7 HTTP Statelessness, Cookies and Sessions.md": "LiBadgeAlert",
+  "Note 8 Login, Password Hashing and Security Guards.md": "LiActivity",
+  "Note 9 MySQL Database and MySQLi CRUD.md": "LiAlarmMinus",
+  "Note 10 AJAX, JSON and Dynamic Endpoints.md": "LiAlignCenter"
+}
